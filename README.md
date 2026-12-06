@@ -33,6 +33,10 @@ The colour choices come from contrast measurements (WCAG 2 and APCA) and a liter
 - Softening glare works better by dimming the page than by lightening the text.
 - Claims that blue-light filters or the 20-20-20 rule prevent eye strain have weak or null evidence.
 
+## Research
+
+The full notes and the contrast scripts are in [`research/`](research/). They were written by AI research agents and are not peer reviewed, so read the caveats in [`research/README.md`](research/README.md).
+
 ## Licence
 
 MIT. See `LICENSE`.

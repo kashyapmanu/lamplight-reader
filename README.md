@@ -11,7 +11,7 @@ Delete the file to uninstall. This is the folder T3 Code's own theme guide point
 
 ## What it does
 
-- **Light mode:** near-white page, warm off-black text (never `#000`), a deeper burnt-orange accent, and body text that stays above 4.5:1 contrast.
+- **Light mode:** a near-white page with a faint cool blue-grey tint on the sidebar, user bubble and code blocks, soft off-black text (never `#000`), and a burnt-orange accent that stands out against the cool surfaces. Body text stays above 4.5:1 contrast.
 - **Dark mode:** a lifted warm-brown background and off-white text instead of near-black and near-white. This cuts glare, and muted text is bright enough to read.
 - **Chat:** serif body text, a monospace code font, clearer heading sizes, underlined links, and tool rows dimmed less so they stay readable.
 - **Popups:** menus and the model picker are about 90% opaque with a blur behind them, so text underneath doesn't show through. Dialogs are solid.

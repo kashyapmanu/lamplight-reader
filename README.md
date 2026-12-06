@@ -24,7 +24,7 @@ These are my preferences. Delete the matching lines in the `css` field if you do
 - The attachment button and voice-input button in the composer are hidden.
 - The composer is compacted into a single row.
 - Dark-mode links are pale blue.
-- Chat body text has a 0.2px outline (`-webkit-text-stroke`) to make it slightly sturdier. Remove the last two `css` rules to turn it off.
+- Chat body text has a 0.1px outline (`-webkit-text-stroke`) to make it slightly sturdier. Remove the last two `css` rules to turn it off.
 
 ## Where the numbers come from
 
